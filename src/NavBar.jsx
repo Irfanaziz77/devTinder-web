@@ -33,9 +33,9 @@ const NavBar = () => {
   </div>
 </div>
     <div className="flex justify-center items-center min-h-screen">
-      <button className="btn btn-primary">
+      {/* <button className="btn btn-primary">
         Click Me
-      </button>
+      </button> */}
     </div>
 
     </div>

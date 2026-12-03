@@ -9,9 +9,10 @@ function App() {
   <>
   <BrowserRouter basename="/">
   <Routes>
-     <Route path="/" element={<Body/>}/>
+     <Route path="/" element={<Body/>}>
      <Route path="/login" element={<Login/>}/>
      <Route path="/profile" element={<Profile/>}/>
+     </Route>
   </Routes>
   </BrowserRouter>
     {/* <NavBar/> */}
